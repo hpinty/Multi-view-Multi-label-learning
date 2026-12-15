@@ -1,0 +1,19 @@
+# Core scientific computing
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+
+# Multi-label classification (used in main.py)
+scikit-multilearn
+
+# Excel export / reading (used in main.py)
+openpyxl
+xlsxwriter
+xlrd
+xlutils
+
+# Feature selection utilities (used in EF2FS, GRAFS, I2VSLC, UGRFS)
+# Note: `skfeature` is provided by scikit-feature (if not on PyPI, install from GitHub: jundongl/scikit-feature)
+skfeature-chappers
